@@ -1,0 +1,102 @@
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    width: 80%;
+    margin: 0 auto;
+    justify-content: space-between;
+    padding: 50px;
+}
+
+ul{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    font-weight: 900;
+    font-size: 20px;
+}
+
+ul button{
+    background-color: black;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-weight: 900;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 80%;
+    margin: 0 auto;
+    padding: 40px;
+    margin-top: -100px;
+}
+
+main .left {
+    flex: 1;
+    max-width: 45%;
+}
+
+main h1{
+    color: white;
+    font-weight: 900;
+    font-size: 60px;
+}
+
+main h2{
+    color: white;
+    font-weight: bolder;
+    margin-top: -20px;
+    font-size: 40px;
+}
+
+h2 span {
+    color: black;
+    font-weight: bolder;
+}
+
+main p {
+    color: #1C1415CC;
+    font-weight: 900;
+    margin-top: 50px;
+    line-height: 1.5;
+}
+
+main img{
+    width: 150px;
+}
+
+.swiper {
+    flex: 1;
+    max-width: 40%;
+}
+
+.swiper-wrapper {
+    width: 100%;
+    display: flex;
+}
+
+.swiper-slide img {
+    width: 100%;
+    object-fit: cover;
+}
